@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 dynamic = ["version"]
 dependencies = [
     "httpx>=0.28",
-    "mcp>=2.3",
+    "mcp>=2.4.1",
 ]
 
 [project.scripts]
